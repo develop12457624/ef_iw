@@ -1,0 +1,185 @@
+:root {
+  --azul: #152d4d;
+  --azul-boton: #234a76;
+  --borde: #d7dfe8;
+  --bs-body-bg: #f5f7fa;
+  --bs-body-color: #202c3a;
+  --bs-body-font-family: system-ui, sans-serif;
+}
+
+.barra {
+  background: var(--azul);
+  color: #fff;
+}
+
+.contenedor-barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  padding-block: 1rem;
+}
+
+.identidad span {
+  display: block;
+  font-size: 0.825rem;
+  color: #dbe5f2;
+}
+
+.identidad strong {
+  font-size: 1.05rem;
+  font-weight: 650;
+}
+
+.navegacion {
+  display: flex;
+  gap: 0.35rem;
+}
+
+.navegacion a {
+  border-radius: 0.25rem;
+  padding: 0.45rem 0.75rem;
+  color: #e0e9f6;
+  text-decoration: none;
+}
+
+.navegacion a:hover,
+.navegacion a.active {
+  background: #2b486d;
+  color: #fff;
+}
+
+.contenido {
+  padding-block: 2.25rem 3rem;
+}
+
+.encabezado-pagina {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+h1, h2 {
+  margin-bottom: 0;
+  color: var(--azul);
+  font-weight: 650;
+}
+
+h1 {
+  font-size: clamp(1.55rem, 4vw, 1.9rem);
+}
+
+h2 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--azul-boton);
+  --bs-btn-border-color: var(--azul-boton);
+  --bs-btn-hover-bg: var(--azul);
+  --bs-btn-hover-border-color: var(--azul);
+  --bs-btn-active-bg: var(--azul);
+  --bs-btn-active-border-color: var(--azul);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--azul-boton);
+  --bs-btn-border-color: var(--azul-boton);
+  --bs-btn-hover-bg: var(--azul-boton);
+  --bs-btn-hover-border-color: var(--azul-boton);
+}
+
+.form-control, .form-select {
+  background-color: #fff;
+}
+
+.form-label {
+  font-weight: 550;
+}
+
+.busqueda {
+  max-width: 26rem;
+  margin-bottom: 1.25rem;
+}
+
+.tabla-contenedor, .panel, .estado-vacio {
+  border: 1px solid var(--borde);
+  border-radius: 0.375rem;
+  background: #fff;
+}
+
+.tabla-contenedor .table {
+  --bs-table-bg: #fff;
+  --bs-table-border-color: var(--borde);
+  margin-bottom: 0;
+}
+
+.tabla-contenedor td, .tabla-contenedor th {
+  padding: 0.8rem;
+}
+
+.tabla-contenedor thead th {
+  --bs-table-bg: #eaf0f7;
+  color: var(--azul);
+  white-space: nowrap;
+}
+
+.tabla-contenedor tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.columna-evento {
+  min-width: 15rem;
+  max-width: 25rem;
+}
+
+.detalle-evento {
+  margin-top: 0.25rem;
+  color: #4c5b6c;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
+.acciones {
+  min-width: 13.5rem;
+}
+
+.panel, .estado-vacio {
+  padding: 1.25rem;
+}
+
+.formulario {
+  max-width: 45rem;
+}
+
+.resumen-evento {
+  margin-bottom: 1.25rem;
+}
+
+.inscripcion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+}
+
+.inscripcion > div {
+  flex: 1 1 15rem;
+  min-width: 0;
+  max-width: 28rem;
+}
+
+@media (max-width: 575px) {
+  .contenido {
+    padding-top: 1.6rem;
+  }
+
+  .panel {
+    padding: 1rem;
+  }
+}
