@@ -1,0 +1,35 @@
+{
+  "name": "eventos-universitarios",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB \"npm run api\" \"vite --host 127.0.0.1\"",
+    "api": "node servidor.cjs",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "jest --runInBand",
+    "test:cobertura": "jest --runInBand --coverage"
+  },
+  "dependencies": {
+    "axios": "^1.13.0",
+    "bootstrap": "5.3.8",
+    "json-server": "0.17.4",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.3"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-env": "^7.28.0",
+    "@babel/preset-react": "^7.28.0",
+    "@testing-library/jest-dom": "^6.9.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "babel-jest": "29.7.0",
+    "concurrently": "^9.2.0",
+    "jest": "29.7.0",
+    "jest-environment-jsdom": "29.7.0",
+    "vite": "^6.4.0"
+  }
+}

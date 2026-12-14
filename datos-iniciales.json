@@ -1,0 +1,17 @@
+{
+  "eventos": [
+    {"id":1,"nombre":"Accesibilidad en aplicaciones web","tipo":"Conferencia","descripcion":"Buenas prácticas para diseñar interfaces accesibles y comprobar su uso con teclado.","fecha":"2027-04-14","hora":"10:00","lugar":"Auditorio principal, sede Huancayo","capacidad":80},
+    {"id":2,"nombre":"Prototipado de interfaces","tipo":"Taller","descripcion":"Diseño y evaluación de un prototipo para un servicio universitario.","fecha":"2027-04-21","hora":"15:00","lugar":"Laboratorio 304, sede Huancayo","capacidad":24},
+    {"id":3,"nombre":"Investigación aplicada en ingeniería","tipo":"Seminario","descripcion":"Presentación de proyectos y discusión de métodos para evaluar sus resultados.","fecha":"2027-04-28","hora":"11:30","lugar":"Aula 205, sede Arequipa","capacidad":40}
+  ],
+  "participantes": [
+    {"id":1,"nombres":"Lucía Fernanda","apellidos":"Quispe Rojas","correo":"lucia.quispe@example.edu.pe","codigo":"20241027","tipo":"Estudiante"},
+    {"id":2,"nombres":"Diego Alonso","apellidos":"Cárdenas Paredes","correo":"diego.cardenas@example.edu.pe","codigo":"D00812","tipo":"Docente"},
+    {"id":3,"nombres":"Valeria Noemí","apellidos":"Huamán Soto","correo":"valeria.huaman@example.edu.pe","codigo":"20242031","tipo":"Estudiante"}
+  ],
+  "inscripciones": [
+    {"id":1,"eventoId":1,"participanteId":1},
+    {"id":2,"eventoId":1,"participanteId":2},
+    {"id":3,"eventoId":2,"participanteId":3}
+  ]
+}
